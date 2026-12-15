@@ -1,4 +1,3 @@
-markdown
 # Olá! Eu sou a Gabrielly Alves
 
 🎓 
