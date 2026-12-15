@@ -1,7 +1,7 @@
 # Olá! Eu sou a Gabrielly Alves
 
 🎓 
-Estudante de **Bacharelado Interdisciplinar em Ciência e Tecnologia** na **UFABC** e futura **Técnica em Inteligência Artificial** pelo **Senac São Paulo**.  
+Estudante de **Bacharelado em Ciência e Tecnologia** na **UFABC** e futura **Técnica em Inteligência Artificial** pelo **Senac São Paulo**.  
 Em transição e construção de carreira na área de **Dados, Business Intelligence e Inteligência Artificial**.
 
 ---
